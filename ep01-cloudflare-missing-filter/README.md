@@ -1,4 +1,4 @@
-# Ep 01: A missing WHERE clause took down 20% of the internet
+# Ep 01: Cloudflare, Nov 18 2025: one missing database filter
 
 Source: [Cloudflare postmortem, 18 Nov 2025](https://blog.cloudflare.com/18-november-2025-outage/)
 
