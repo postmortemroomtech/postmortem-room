@@ -8,4 +8,4 @@ Real outages, explained by a backend engineer, with a small runnable copy of eac
 
 Every fact comes from the company's own public postmortem, linked in each folder.
 
-YouTube: Postmortem Room (search "Postmortem Room Tech")
+YouTube: Postmortem RoomTech (search "Postmortem Room Tech")
